@@ -38,3 +38,4 @@ The program starts with two sample students and two sample courses. Use the menu
 
 ## Team collaboration
 Use separate branches for team members, commit meaningful changes, and merge work through pull requests. Record only work that each member actually completes.
+- Team members work on separate branches and review changes via pull requests before merging into `main`.
