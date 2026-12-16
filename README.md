@@ -1,41 +1,34 @@
 # Student Course Registration System
 
-A simple Java console application for managing students, courses, and course registrations.
+## Project Description
+This project is a simple Student Course Registration System developed using Java. It allows students to register for available courses and view their registered courses.
 
-## Features
-- Add a student.
-- Add a course with a maximum capacity.
-- Display courses that still have available seats.
-- Register a student in a course.
-- Display the courses registered by a student.
-- Prevent duplicate student IDs, course codes, and duplicate registrations.
-- Prevent registration when a course is full.
+## Main Features
+- Add students.
+- Add courses.
+- Display available courses.
+- Register students in courses.
+- Display registered courses for each student.
+- Check course capacity and prevent duplicate registrations.
 
-## Project structure
-```text
-Student-Course-Registration-System/
-├── src/
-│   ├── Main.java
-│   ├── Student.java
-│   ├── Course.java
-│   └── RegistrationSystem.java
-├── README.md
-└── .gitignore
-```
+## Technologies Used
+- Java
+- Git
+- GitHub
 
-## Requirements
-- Java JDK 8 or later.
+## Project Structure
+The project contains the following Java source files:
 
-## How to run
-Open a terminal in the project folder and run:
+- `Student.java`
+- `Course.java`
+- `RegistrationSystem.java`
+- `Main.java`
 
-```bash
-javac src/*.java
-java -cp src Main
-```
+## How to Run the Project
+1. Make sure Java JDK is installed.
+2. Open the project folder in Visual Studio Code.
+3. Compile the Java files.
+4. Run the `Main` class.
 
-The program starts with two sample students and two sample courses. Use the menu to test the features.
-
-## Team collaboration
-Use separate branches for team members, commit meaningful changes, and merge work through pull requests. Record only work that each member actually completes.
-- Team members work on separate branches and review changes via pull requests before merging into `main`.
+## Team Collaboration
+The project uses GitHub for source code management and collaboration between team members.
